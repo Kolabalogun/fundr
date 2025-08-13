@@ -14,8 +14,8 @@ const createTestStore = (preloadedState = {}) => {
 };
 
 interface ExtendedRenderOptions extends Omit<RenderOptions, 'wrapper'> {
-  preloadedState?: any;
-  store?: any;
+  preloadedState?: Record<string, unknown>;
+  store?: ReturnType<typeof createTestStore>;
 }
 
 export const renderWithProviders = (

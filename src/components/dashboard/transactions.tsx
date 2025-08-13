@@ -87,7 +87,6 @@ const mockTransactions: Transaction[] = [
 
 export default function TransactionsPage() {
   const [selectedAccount, setSelectedAccount] = useState("All Accounts");
-  const [currentPage, setCurrentPage] = useState(1);
   const [selectedRows, setSelectedRows] = useState<string[]>([]);
 
   const handleSelectAll = () => {
